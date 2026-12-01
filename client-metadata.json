@@ -1,0 +1,11 @@
+{
+  "client_id": "https://dakine68.github.io/samokat-oauth-client/client-metadata.json",
+  "client_name": "Food Rec App (local)",
+  "redirect_uris": [
+    "http://127.0.0.1:8000/api/v1/providers/samokat/callback"
+  ],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none",
+  "scope": "mcp.samokat.showcase:view mcp.samokat.address:update mcp.samokat.cart:update mcp.samokat.cart:checkout"
+}
